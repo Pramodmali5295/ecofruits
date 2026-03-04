@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+  }
+
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 150 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 150 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 20% 10%;
+
+    --primary: 140 45% 28%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 90 20% 94%;
+    --secondary-foreground: 150 20% 10%;
+
+    --muted: 90 15% 95%;
+    --muted-foreground: 150 10% 40%;
+
+    --accent: 38 80% 50%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 140 15% 85%;
+    --input: 140 15% 85%;
+    --ring: 140 45% 28%;
+
+    --radius: 0.5rem;
+
+    --eco-dark: 150 30% 12%;
+    --eco-green: 140 45% 28%;
+    --eco-light: 120 30% 96%;
+    --eco-gold: 38 80% 50%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Source Sans 3', sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-body);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-display);
+  }
+}
+
+@layer utilities {
+  .bg-eco-dark {
+    background-color: hsl(var(--eco-dark));
+  }
+
+  .bg-eco-green {
+    background-color: hsl(var(--eco-green));
+  }
+
+  .bg-eco-light {
+    background-color: hsl(var(--eco-light));
+  }
+
+  .text-eco-gold {
+    color: hsl(var(--eco-gold));
+  }
+
+  .text-eco-green {
+    color: hsl(var(--eco-green));
+  }
+
+  .bg-eco-gold {
+    background-color: hsl(var(--eco-gold));
+  }
+}
